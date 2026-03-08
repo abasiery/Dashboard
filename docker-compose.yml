@@ -1,0 +1,14 @@
+version: "3.8"
+
+services:
+  dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      # Set your API URL for the dashboard data (e.g. JSONPlaceholder)
+      - NEXT_PUBLIC_API_URL=https://jsonplaceholder.typicode.com
+    restart: unless-stopped

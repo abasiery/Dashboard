@@ -1,0 +1,30 @@
+# Dependencies
+node_modules
+npm-debug.log*
+.yarn
+.pnp
+.pnp.*
+
+# Build output
+.next
+out
+build
+
+# Git
+.git
+.gitignore
+
+# IDE and misc
+.DS_Store
+*.pem
+.env*.local
+.vercel
+
+# Docker
+Dockerfile*
+docker-compose*
+.docker
+
+# Docs (optional: remove if you want them in image)
+CONTRIBUTING.md
+README.md
